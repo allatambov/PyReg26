@@ -81,9 +81,17 @@
 
 * Практикум 6. Линейные модели с фиктивными переменными ([practice06.ipynb](https://github.com/allatambov/PyReg26/blob/main/practice06.ipynb)), решения ([practice06-solutions.ipynb](https://github.com/allatambov/PyReg26/blob/main/practice06-solutions.ipynb))
 
-### Неделя 6. Критерий Стьюдента для двух выборок
+### Неделя 7. Критерий Стьюдента для двух выборок
 
 * Практикум 7. Критерий Стьюдента для двух выборок и линейные модели ([practice07.ipynb](https://github.com/allatambov/PyReg26/blob/main/practice07.ipynb))
+
+### Неделя 8. Модерация и сравнение групп
+
+* Практикум 8. Модерация и модели с эффектом взаимодействия ([practice08.ipynb](https://github.com/allatambov/PyReg26/blob/main/practice08.ipynb))
+
+### Неделя 9. Модерация: продолжение
+
+* Практикум 9. Модели с эффектом взаимодействия: продолжение ([practice09.ipynb](https://github.com/allatambov/PyReg26/blob/main/practice09.ipynb), [Salaries.csv](https://github.com/allatambov/PyReg26/blob/main/Salaries.csv))
 
 ## Задачи для тренировки (подготовка к практикуму)
 
