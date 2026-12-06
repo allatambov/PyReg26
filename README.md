@@ -98,3 +98,7 @@
 * Набор задач 1: [training_g01.ipynb](https://github.com/allatambov/PyReg26/blob/main/training_g01.ipynb)
 * Набор задач 2: [training_g02.ipynb](https://github.com/allatambov/PyReg26/blob/main/training_g02.ipynb)
 
+Демоверсия практикума:
+
+* Задания: [practice-demo.ipynb](https://github.com/allatambov/PyReg26/blob/main/practice-demo.ipynb)
+* Памятка, которую можно использовать: [legal-cheat.ipynb](https://github.com/allatambov/PyReg26/blob/main/legal-cheat.ipynb)
