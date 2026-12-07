@@ -91,7 +91,7 @@
 
 ### Неделя 9. Модерация: продолжение
 
-* Практикум 9. Модели с эффектом взаимодействия: продолжение ([practice09.ipynb](https://github.com/allatambov/PyReg26/blob/main/practice09.ipynb), [Salaries.csv](https://github.com/allatambov/PyReg26/blob/main/Salaries.csv))
+* Практикум 9. Модели с эффектом взаимодействия: продолжение ([practice09.ipynb](https://github.com/allatambov/PyReg26/blob/main/practice09.ipynb), [Salaries.csv](https://github.com/allatambov/PyReg26/blob/main/Salaries.csv)), решения ([practice09-solutions.ipynb](https://github.com/allatambov/PyReg26/blob/main/practice09-solutions.ipynb))
 
 ## Задачи для тренировки (подготовка к практикуму)
 
